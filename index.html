@@ -252,6 +252,11 @@
     }
 
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .button:hover, .card:hover { transform: none; } .logo-frame { animation: none; } }
+  @media (max-width: 800px) {
+      .nav-links { gap: 12px; }
+      .nav-links a[href="blog/"], .nav-links a[href="downloads/"] { display: inline; }
+    }
+    @media (max-width: 520px) { .nav-links .button { display: none; } }
   </style>
 </head>
 <body>
@@ -263,7 +268,8 @@
       </a>
       <div class="nav-links">
         <a href="#guides">Guides</a>
-        <a href="#downloads">Downloads</a>
+        <a href="blog/">Blog</a>
+        <a href="downloads/">Downloads</a>
         <a href="#about">About</a>
         <a class="button small" href="https://www.youtube.com/@60SecOps" target="_blank" rel="noopener">YouTube ↗</a>
       </div>
@@ -352,10 +358,16 @@
       </article>
     </section>
 
+    <section class="section wrap" id="intel-amt">
+      <div class="download-box">
+        <div><h3>Intel AMT and MeshCommander</h3><p>Check whether your PC can show and control its boot screen remotely.</p></div>
+        <a class="button" href="guides/intel-amt/">Open the Intel AMT guide</a>
+      </div>
+    </section>
     <section class="section wrap" id="downloads">
       <div class="download-box">
-        <div><h3>WSL 2 + Ubuntu command sheet</h3><p>Get the commands ready for the upcoming WSL 2 beginner guide.</p></div>
-        <a class="button" href="downloads/wsl2-ubuntu-commands.txt" download>Download .TXT</a>
+        <div><h3>Download setup and command sheets</h3><p>Get the Intel AMT, Proxmox, and WSL guides in PDF, Word, or plain text.</p></div>
+        <a class="button" href="downloads/">Browse downloads</a>
       </div>
     </section>
   </main>

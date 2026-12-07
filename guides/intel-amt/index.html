@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Check Intel AMT compatibility, enable it on a Dell, find the correct IP address, and test remote KVM with MeshCommander.">
+  <title>Intel AMT and MeshCommander setup guide — 60SecOps</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="../../assets/guides.css">
+  <script src="../../assets/copy.js" defer></script>
+</head>
+<body>
+  <header><nav class="wrap" aria-label="Main navigation">
+    <a class="brand" href="../../"><span class="brand-image"><img src="../../assets/60secops-logo.png" alt=""></span><span>60Sec<em>Ops</em></span></a>
+    <div class="subnav"><a href="../../blog/">Blog</a><a href="../../downloads/">Downloads</a></div>
+  </nav></header>
+  <main class="wrap reading">
+    <article>
+      <h1>Before you buy a PiKVM, check your PC for Intel AMT</h1>
+      <p class="lead">I wanted a way to see what a homelab PC was doing when it stopped coming back online after a restart. Before buying a separate KVM, I wanted to see what the Dell I already owned could do.</p>
+      <p><a class="button" href="../../downloads/#intel-amt">Download the setup sheet</a></p>
+
+      <section aria-labelledby="compatibility">
+        <h2 id="compatibility">Check the exact configuration</h2>
+        <p>Look up the model and processor on the manufacturer’s support page. A vPro sticker is a clue. Confirm that your configuration supports Intel AMT and hardware KVM before counting on a remote boot screen. On newer systems, look for vPro Enterprise. <a href="https://www.intel.com/content/www/us/en/support/articles/000090499/technologies/intel-active-management-technology-intel-amt.html">Intel’s compatibility comparison</a></p>
+      </section>
+
+      <section aria-labelledby="firmware">
+        <h2 id="firmware">Enable AMT on the target PC</h2>
+        <ol>
+          <li>Connect the target to power and onboard Ethernet. Connect your second computer to the same local network.</li>
+          <li>On supported Dell models, open <strong>F12 → Intel Management Engine BIOS Extension</strong>. Menu paths vary by PC.</li>
+          <li>Enable manageability and KVM in the firmware. Set a unique AMT password, keep local approval enabled, then choose <strong>Activate Network Access</strong> and save.</li>
+        </ol>
+        <p><a href="https://www.dell.com/support/kbdoc/en-us/000228454/how-to-enter-the-intel-amt-configuration-menu-on-mebx-enabled-vpro-computers">Dell’s firmware menu instructions</a> · <a href="https://software.intel.com/sites/manageability/AMT_Implementation_and_Reference_Guide/WordDocuments/manualsetupandconfigurationfromrelease60.htm">Intel’s manual configuration guide</a></p>
+      </section>
+
+      <section aria-labelledby="address">
+        <h2 id="address">Find the target’s Ethernet address</h2>
+        <p>In Windows on the target Dell, install its <strong>Intel Management Engine Components</strong> package if you need the Windows driver. Check <strong>Device Manager → System devices → Intel Management Engine Interface</strong>. The driver helps Windows talk to the management firmware. Remote KVM uses AMT itself. <a href="https://www.dell.com/support/home/en-us/drivers/driversdetails?driverid=0mj2g">Dell’s driver package</a> · <a href="https://www.intel.com/content/www/us/en/developer/articles/guide/getting-started-with-active-management-technology.html">Intel’s driver notes</a></p>
+        <p>Open Command Prompt on the target and run this command.</p>
+        <div class="command-block">
+          <pre><code id="ipconfig">ipconfig</code></pre>
+          <button class="button secondary small copy-button" type="button" data-copy="ipconfig" data-status="copy-ipconfig" hidden>Copy command</button>
+        </div>
+        <p id="copy-ipconfig" class="copy-status" role="status"></p>
+        <p>Under <strong>Ethernet</strong>, find <strong>IPv4 Address</strong>. Windows and AMT share the wired IPv4 address when both use DHCP. If you configured a separate static AMT address, use that address. <a href="https://software.intel.com/sites/manageability/AMT_Implementation_and_Reference_Guide/WordDocuments/configuringtheintelamtipaddress.htm">Intel’s IP addressing guide</a></p>
+      </section>
+
+      <section aria-labelledby="connect">
+        <h2 id="connect">Install MeshCommander on the second PC</h2>
+        <p>Download the <strong>Windows Installer</strong>, run it on the second PC, and open MeshCommander. Select <strong>Add Computer</strong>, enter the target AMT address and credentials, then choose <strong>Connect → Remote Desktop</strong>. Use the TLS option when your system requires it. Approve the consent prompt on the target if one appears. <a href="https://meshcommander.com/">MeshCommander downloads</a> · <a href="https://www.intel.com/content/www/us/en/support/articles/000102462/technologies.html">Intel’s TLS requirements</a></p>
+      </section>
+
+      <section aria-labelledby="proof">
+        <h2 id="proof">Prove it works before Windows loads</h2>
+        <p>Start the hardware viewer, restart the target, and use the viewer to press its boot-menu key. A moving selection on the boot screen confirms both video and keyboard control. If the viewer shows power status but the screen stays blank, check KVM support, firmware redirection settings, and the graphics output your model can capture.</p>
+        <p>For wireless, first configure a supported AMT Wi-Fi profile. Test with Ethernet disconnected while the target is on, then test sleep and shutdown separately if you need access in those states. <a href="https://www.intel.com/content/www/us/en/docs/active-management-technology/developer-guide/2021/wi-fi-connections.html">Intel’s wireless guidance</a></p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
