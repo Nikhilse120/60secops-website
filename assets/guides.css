@@ -1,0 +1,26 @@
+.reading { width: min(780px, calc(100% - 40px)); padding: 48px 0 74px; }
+.reading h1 { font-size: clamp(40px, 7vw, 68px); margin-top: 0; }
+.reading .lead { color: var(--muted); font-size: clamp(17px, 2.3vw, 21px); margin-bottom: 28px; }
+.reading section { margin-top: 36px; scroll-margin-top: 90px; }
+.reading h2 { font-size: clamp(24px, 4vw, 36px); line-height: 1.15; margin: 0 0 12px; letter-spacing: -.035em; }
+.reading p, .reading li { color: #ccd7e7; }
+.reading li + li { margin-top: 8px; }
+.reading a:not(.button) { color: var(--cyan); text-underline-offset: 3px; }
+.reading a:not(.button):hover { text-decoration-thickness: 2px; }
+.reading .resource { padding: clamp(18px, 4vw, 28px); background: var(--panel); border: 1px solid var(--line); border-radius: 18px; }
+.reading .actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0 0; }
+.command-block { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: #050b13; }
+.command-block pre { flex: 1; min-width: 0; }
+.copy-button[hidden] { display: none; }
+.copy-status:empty { display: none; }
+.copy-status { font-size: 14px; }
+.subnav { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: flex-end; }
+.subnav a { text-decoration: none; color: var(--text); font-size: 14px; }
+.subnav a[aria-current="page"] { color: var(--cyan); }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
+@media (max-width: 500px) {
+  .reading { padding-top: 34px; }
+  .subnav { gap: 8px 12px; }
+  nav { gap: 12px; }
+  .button { padding-inline: 15px; }
+}

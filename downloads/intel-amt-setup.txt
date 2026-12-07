@@ -1,0 +1,20 @@
+60SecOps
+
+Intel AMT and MeshCommander setup sheet
+
+Check your hardware
+Confirm Intel AMT and hardware KVM for your exact computer configuration.
+
+Enable Intel AMT
+Connect the target to power and onboard Ethernet. On supported Dell models, open F12 and select Intel Management Engine BIOS Extension. Enable manageability and KVM, set a unique password, and activate network access.
+
+Find the target's address
+On the target Dell, open Command Prompt. Under Ethernet, use IPv4 Address when the host and AMT share the DHCP address. If AMT has its own static address, use that instead.
+
+ipconfig
+
+Install the Windows viewer
+On the second PC, run the MeshCommander Windows installer from https://meshcommander.com/. Add the target using its AMT address and credentials. Use TLS when required by your system. Open Remote Desktop and approve any local consent prompt.
+
+Test before Windows loads
+In the hardware viewer, restart the target and open its boot menu. Move the selection to check that both video and keyboard control work. Test wireless separately using a supported AMT Wi-Fi profile.

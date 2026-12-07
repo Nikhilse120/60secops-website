@@ -1,0 +1,62 @@
+60SecOps
+
+Proxmox, Docker, and Portainer commands
+
+Update Ubuntu Server
+Run the following commands inside your Ubuntu Server VM after signing in.
+
+sudo apt update
+sudo apt upgrade
+
+Add Docker's official repository
+Paste this whole block, including the EOF line.
+
+sudo apt install ca-certificates curl
+sudo install -d -m 0755 /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg \
+  -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+
+ubuntu_suite="$(. /etc/os-release; printf '%s' "${UBUNTU_CODENAME:-$VERSION_CODENAME}")"
+architecture="$(dpkg --print-architecture)"
+
+sudo tee /etc/apt/sources.list.d/docker.sources > /dev/null <<EOF
+Types: deb
+URIs: https://download.docker.com/linux/ubuntu
+Suites: $ubuntu_suite
+Components: stable
+Architectures: $architecture
+Signed-By: /etc/apt/keyrings/docker.asc
+EOF
+
+sudo apt update
+
+Install and test Docker
+Look for “Hello from Docker!” The test container exits after printing its message.
+
+sudo apt install docker-ce docker-ce-cli containerd.io \
+  docker-buildx-plugin docker-compose-plugin
+sudo docker run hello-world
+
+Install Portainer Community Edition
+Create the data volume and start the Portainer container.
+
+sudo docker volume create portainer_data
+sudo docker run -d \
+  --name portainer \
+  --restart=always \
+  -p 9443:9443 \
+  -v /var/run/docker.sock:/var/run/docker.sock \
+  -v portainer_data:/data \
+  portainer/portainer-ce:lts
+
+Open Portainer
+Confirm Portainer shows Up. Find the VM’s local IP and open https://<VM-IP>:9443 in your browser. A DHCP reservation can keep that address the same.
+
+sudo docker ps
+hostname -I
+
+Get the setup token if prompted
+Look for setup_token= in the logs. Keep the token private and use it in the setup form.
+
+sudo docker logs portainer
