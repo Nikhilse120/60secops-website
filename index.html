@@ -258,7 +258,7 @@
     }
     @media (max-width: 520px) { .nav-links .button { display: none; } }
   </style>
-</head>
+<link rel="stylesheet" href="/assets/tutorials.css"></head>
 <body>
   <header>
     <nav class="wrap" aria-label="Main navigation">
@@ -276,105 +276,11 @@
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="dot"></span> Learn it. Run it. Remember it.</div>
-        <h1>Practical IT guides.<br><span>No unnecessary filler.</span></h1>
-        <p>Clear Windows, Linux, cloud and homelab tutorials—with commands you can copy and use immediately.</p>
-        <div class="hero-actions">
-          <a class="button" href="#guides">Explore the latest guide</a>
-          <a class="button secondary" href="https://www.youtube.com/@60SecOps?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
-        </div>
-        <div class="topic-row" aria-label="60SecOps topics">
-          <span>Windows</span><span>Linux</span><span>Proxmox</span><span>Cloud</span><span>Homelab</span>
-        </div>
-      </div>
-      <div class="hero-visual" aria-label="60SecOps technology illustration">
-        <div class="logo-frame">
-          <img class="hero-logo" src="assets/60secops-logo.png" alt="60SecOps stopwatch surrounded by cloud, server, Docker, Proxmox and Azure symbols">
-          <span class="float-chip one">&gt; practical_guides</span>
-          <span class="float-chip two">● systems_online</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section wrap" id="guides">
-      <div class="section-head">
-        <div>
-          <span class="tag">Latest Windows guide</span>
-          <h2>Clear the RAM cache</h2>
-        </div>
-        <p>See how to inspect memory usage and clear standby memory using Microsoft Sysinternals RAMMap.</p>
-      </div>
-
-      <article class="guide">
-        <div class="guide-copy">
-          <span class="tag">Windows + Sysinternals</span>
-          <h3>Windows PC running slow?</h3>
-          <p>Use Microsoft RAMMap to inspect memory usage and clear the standby list in a few simple steps.</p>
-          <div class="guide-actions">
-            <a class="button" href="https://youtu.be/b4l_Hu2OBkI" target="_blank" rel="noopener">Watch full guide ↗</a>
-            <a class="button secondary" href="https://www.youtube.com/@60SecOps?sub_confirmation=1" target="_blank" rel="noopener">More Windows guides</a>
-          </div>
-        </div>
-        <div class="video-pane">
-          <div class="video-frame">
-            <iframe src="https://www.youtube-nocookie.com/embed/b4l_Hu2OBkI" title="Windows PC Running Slow? Clear RAM Cache in Seconds" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-          <div class="video-caption"><span><strong>Latest guide:</strong> Clear RAM Cache</span><span>Windows 11</span></div>
-        </div>
-      </article>
-    </section>
-
-    <section class="section wrap">
-      <div class="section-head">
-        <h2>What you’ll learn</h2>
-        <p>Fast solutions for everyday problems, plus complete projects that build practical infrastructure skills.</p>
-      </div>
-      <div class="cards">
-        <article class="card"><div class="icon">⊞</div><h3>Windows & WSL</h3><p>Windows tips, Windows Server, troubleshooting, built-in tools and Linux running alongside Windows.</p></article>
-        <article class="card"><div class="icon">$_</div><h3>Linux</h3><p>Beginner-friendly commands, server administration and practical command-line demonstrations.</p></article>
-        <article class="card"><div class="icon">PX</div><h3>Proxmox & Virtualization</h3><p>Build virtual machines, containers and dependable infrastructure in a real homelab.</p></article>
-        <article class="card"><div class="icon">DK</div><h3>Docker & Self-Hosting</h3><p>Deploy useful services, understand containers and keep control of your own applications.</p></article>
-        <article class="card"><div class="icon">NW</div><h3>Networking & Monitoring</h3><p>Troubleshoot connectivity and monitor systems, services and infrastructure health.</p></article>
-        <article class="card"><div class="icon">AZ</div><h3>Azure & Cloud</h3><p>Learn cloud fundamentals, administration and practical workflows you can apply at work.</p></article>
-      </div>
-    </section>
-
-    <section class="section wrap" id="about">
-      <article class="about">
-        <div>
-          <span class="tag">About 60SecOps</span>
-          <h2>Learn by building something real</h2>
-          <p>I build, test, troubleshoot and explain practical IT projects across Windows, Linux, virtualization, self-hosting, networking and cloud. Follow along, understand each step and keep the commands for later.</p>
-          <a class="button secondary" href="https://www.youtube.com/@60SecOps?sub_confirmation=1" target="_blank" rel="noopener">Join the channel ↗</a>
-        </div>
-        <div class="process" aria-label="How 60SecOps guides work">
-          <div class="process-row"><b>01</b><div><strong>See the result</strong><span>Know what you are building before you begin.</span></div></div>
-          <div class="process-row"><b>02</b><div><strong>Follow the steps</strong><span>Use focused instructions without unnecessary filler.</span></div></div>
-          <div class="process-row"><b>03</b><div><strong>Keep the commands</strong><span>Download the exact commands and reuse them later.</span></div></div>
-        </div>
-      </article>
-    </section>
-
-    <section class="section wrap" id="intel-amt">
-      <div class="download-box">
-        <div><h3>Intel AMT and MeshCommander</h3><p>Check whether your PC can show and control its boot screen remotely.</p></div>
-        <a class="button" href="guides/intel-amt/">Open the Intel AMT guide</a>
-      </div>
-    </section>
-    <section class="section wrap" id="downloads">
-      <div class="download-box">
-        <div><h3>Download setup and command sheets</h3><p>Get the Intel AMT, Proxmox, and WSL guides in PDF, Word, or plain text.</p></div>
-        <a class="button" href="downloads/">Browse downloads</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
+<main class="wrap tutorials" id="top"><div class="home-intro"><h1>Practical fixes for Windows and your home lab</h1><p class="lead">Follow step-by-step tutorials for repairing a Windows PC, setting up Proxmox, and managing a computer remotely.</p><a class="button" href="/blog/">Browse tutorials</a><a class="button secondary" href="/downloads/">Get the downloads</a></div><section id="guides"><h2>What are you working on?</h2><div class="tutorial-grid path-grid"><a href="/blog/#windows"><strong>Fix or set up Windows</strong><span>Installation, boot errors, updates, and backups</span></a><a href="/blog/#proxmox"><strong>Build a Proxmox home lab</strong><span>Host setup, backups, and monitoring</span></a><a href="/guides/intel-amt/"><strong>Manage a PC remotely</strong><span>Intel AMT setup and remote console control</span></a></div></section><section><h2>Start with these walkthroughs</h2><div class="tutorial-grid"><article class="tutorial-card"><a tabindex="-1" aria-hidden="true" href="/blog/windows-repair-commands/"><img loading="lazy" src="https://i.ytimg.com/vi/ltC9vIe3H3I/hqdefault.jpg" alt=""></a><div><p class="topic">Windows</p><h3><a href="/blog/windows-repair-commands/">Windows repair commands and when to use them</a></h3></div></article><article class="tutorial-card"><a tabindex="-1" aria-hidden="true" href="/blog/windows-11-usb/"><img loading="lazy" src="https://i.ytimg.com/vi/j4oAMSthns8/hqdefault.jpg" alt=""></a><div><p class="topic">Windows</p><h3><a href="/blog/windows-11-usb/">Install Windows 11 from a USB drive</a></h3></div></article><article class="tutorial-card"><a tabindex="-1" aria-hidden="true" href="/blog/proxmox-first-steps/"><img loading="lazy" src="https://i.ytimg.com/vi/9dD1Dhnsxq8/hqdefault.jpg" alt=""></a><div><p class="topic">Proxmox</p><h3><a href="/blog/proxmox-first-steps/">Set up a new Proxmox host and test backups</a></h3></div></article></div></section><section><h2>More to explore</h2><div class="tutorial-grid"><article class="tutorial-card"><a tabindex="-1" aria-hidden="true" href="/blog/rammap-standby-memory/"><img loading="lazy" src="https://i.ytimg.com/vi/b4l_Hu2OBkI/hqdefault.jpg" alt=""></a><div><p class="topic">Windows</p><h3><a href="/blog/rammap-standby-memory/">Inspect and clear standby memory with RAMMap</a></h3></div></article><article class="tutorial-card"><a tabindex="-1" aria-hidden="true" href="/blog/inaccessible-boot-device/"><img loading="lazy" src="https://i.ytimg.com/vi/u9IlnIE98nM/hqdefault.jpg" alt=""></a><div><p class="topic">Windows</p><h3><a href="/blog/inaccessible-boot-device/">Troubleshoot INACCESSIBLE_BOOT_DEVICE on Windows 11</a></h3></div></article><article class="tutorial-card"><a tabindex="-1" aria-hidden="true" href="/blog/uptime-kuma-telegram/"><img loading="lazy" src="https://i.ytimg.com/vi/l-2klZexNeo/hqdefault.jpg" alt=""></a><div><p class="topic">Proxmox</p><h3><a href="/blog/uptime-kuma-telegram/">Monitor Proxmox services with Uptime Kuma and Telegram</a></h3></div></article></div></section><section id="about"><h2>About 60SecOps</h2><p>I document the Windows fixes and lab projects I test so you can follow the steps on your own setup.</p></section></main>  <footer>
     <div class="wrap footer-row"><span>© <span id="year"></span> 60SecOps</span><span>Practical IT, explained clearly.</span></div>
   </footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
+
+
