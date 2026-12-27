@@ -1,0 +1,22 @@
+Windows 11 C drive cleanup checklist
+60SecOps companion reference
+https://60secops.com/blog/windows-11-c-drive-full/
+Video: https://www.youtube.com/watch?v=LbSRxwOb-oE
+
+Measure before cleanup
+Open File Explorer → This PC. Note free space. Settings → System → Storage: review largest categories.
+
+Find large files
+Use WizTree or another trusted disk analyzer. Inspect folders and file names, including Downloads, Documents, Pictures and Videos. Do not confuse the demonstrated test file with unknown real files.
+
+Clean safely
+Review Temporary files and Cleanup recommendations. Downloads and Recycle Bin may contain files you want. Never manually delete unknown system, program or hidden application files.
+
+Remove unused apps
+Settings → Apps → Installed apps or Run → appwiz.cpl. Sort by size if available. Uninstall recognized, unneeded apps only; avoid deleting drivers, shared runtimes and dependencies.
+
+Prevent recurrence
+Copy wanted large files to backed-up storage and verify copies before deleting originals. Review sync settings. Configure Storage Sense retention carefully, then compare free space and check important apps and files.
+
+References
+Microsoft: Storage Sense: https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense

@@ -1,0 +1,38 @@
+Windows 11 won’t boot? Diagnose and repair startup without resetting
+If Windows fails to start, do not rush to reset the PC. Start with the symptom, protect your data and select the repair that matches the diagnosed cause. The walkthrough was performed in a controlled Windows 11 lab. Commands and drive letters are examples, not a universal repair sequence.
+https://60secops.com/blog/windows-11-boot-repair/
+
+1. Enter Windows Recovery Environment
+Use Advanced startup, the recovery menu, or Windows installation media → Repair your computer. Choose Troubleshoot → Advanced options → Startup Repair. If it cannot repair the PC, open Command Prompt. Have your BitLocker recovery key and a separate backup drive ready; if hardware failure is suspected, recover data before writing to the disk.
+
+2. Identify Windows and inspect the repair log
+Drive letters can differ in WinRE. Inspect disks and volumes first; exit DiskPart before regular commands. The demo uses C: for Windows, but substitute your verified volume. A locked BitLocker drive needs its authorized recovery key.
+diskpart
+list disk
+list volume
+exit
+manage-bde -status
+dir C:\Windows\System32\winload.efi
+notepad C:\Windows\System32\LogFiles\Srt\SrtTrail.txt
+
+3. Check file system and protected system files
+Start with the read-only CHKDSK check. If it reports errors, back up first and investigate disk health before considering /f. Offline SFC needs the correct boot and Windows directories; the example assumes both are on C:. DISM ScanHealth checks the offline Windows image; if repair is needed use RestoreHealth with an appropriate matching repair source. Do not use /Online to target the installed OS from WinRE.
+chkdsk C:
+sfc /scannow /offbootdir=C:\ /offwindir=C:\Windows
+DISM /Image:C:\ /Cleanup-Image /ScanHealth
+
+4. Choose the recovery option for your symptoms
+If the problem began after an update or driver change, use Uninstall Updates, System Restore or Safe Mode as appropriate. Inspect storage-driver settings in an offline registry only if a specific driver issue is suspected; do not change Start values without a verified cause and recovery plan. If files are not backed up, use a separate accessible drive; Notepad → File → Open can help browse and copy files. Verify the backup before proceeding.
+
+5. Repair EFI boot files only when the diagnosis warrants it
+For UEFI/GPT systems, confirm the disk and EFI System Partition (ESP) in DiskPart. Select the verified disk, list partitions, select the verified System partition, and assign an unused letter such as S:. Exit DiskPart. Back up the existing BCD and data first. Verify the existing boot files and store. If confirmed missing or corrupted, the example BCDBoot command rebuilds UEFI files. Never clean, delete or format partitions for this workflow. With /s, BCDBoot does not create a new firmware NVRAM entry; BIOS/MBR and multi-boot systems need a different procedure.
+dir S:\EFI\Microsoft\Boot
+bcdedit /store S:\EFI\Microsoft\Boot\BCD /enum all
+bcdboot C:\Windows /s S: /f UEFI
+
+6. Verify after booting Windows
+After successful boot open an elevated Command Prompt. Verify the current BCD and Windows RE status. If recovery is disabled, run reagentc /enable, then check again. In the demo recovery was enabled and its BCD identifier matched the recoverysequence. Keep your recovery media and backup until the PC is stable.
+bcdedit /enum {current}
+reagentc /info
+reagentc /enable
+reagentc /info

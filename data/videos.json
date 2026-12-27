@@ -1,5 +1,500 @@
 [
   {
+    "videoId": "ybzSyoBAO4Y",
+    "title": "Fix random PC crashes with this hidden tool",
+    "url": "https://www.youtube.com/watch?v=ybzSyoBAO4Y",
+    "published": "2026-12-24T18:15:15Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/ybzSyoBAO4Y/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT27S",
+    "guide": null
+  },
+  {
+    "videoId": "wxaZfYOjBc8",
+    "title": "Why Pay for Google Drive When You Can Build Your Own Cloud?",
+    "url": "https://www.youtube.com/watch?v=wxaZfYOjBc8",
+    "published": "2026-12-22T16:00:38Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/wxaZfYOjBc8/maxresdefault.jpg",
+    "category": "Self-hosting",
+    "topics": [
+      "Self-hosting"
+    ],
+    "format": "long",
+    "duration": "PT9M18S",
+    "guide": "/blog/nextcloud-proxmox/"
+  },
+  {
+    "videoId": "7nmxFVUE3TU",
+    "title": "The Built-In Windows 11 Hack That Resets Passwords: Part 2",
+    "url": "https://www.youtube.com/watch?v=7nmxFVUE3TU",
+    "published": "2026-12-21T19:00:29Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/7nmxFVUE3TU/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT31S",
+    "guide": null
+  },
+  {
+    "videoId": "gtiBvvHOkos",
+    "title": "Automate Windows cleanup with Storage Sense",
+    "url": "https://www.youtube.com/watch?v=gtiBvvHOkos",
+    "published": "2026-12-21T16:00:28Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/gtiBvvHOkos/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT46S",
+    "guide": "/blog/windows-11-c-drive-full/"
+  },
+  {
+    "videoId": "vWOY5OdeTeQ",
+    "title": "Windows Password Reset: Command Prompt Trick!",
+    "url": "https://www.youtube.com/watch?v=vWOY5OdeTeQ",
+    "published": "2026-12-21T03:59:02Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/vWOY5OdeTeQ/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT33S",
+    "guide": null
+  },
+  {
+    "videoId": "LbSRxwOb-oE",
+    "title": "C Drive Full? Here's How to FREE Up Space",
+    "url": "https://www.youtube.com/watch?v=LbSRxwOb-oE",
+    "published": "2026-12-19T16:00:00Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/LbSRxwOb-oE/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "long",
+    "duration": "PT12M4S",
+    "guide": "/blog/windows-11-c-drive-full/"
+  },
+  {
+    "videoId": "5RcaBWM-N_0",
+    "title": "The easiest way to backup Windows 11 without third-party apps",
+    "url": "https://www.youtube.com/watch?v=5RcaBWM-N_0",
+    "published": "2026-12-18T16:00:22Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/5RcaBWM-N_0/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT1M9S",
+    "guide": null
+  },
+  {
+    "videoId": "4UTiixPWKLk",
+    "title": "The fastest way to update all your Windows apps #windows #tech #shorts",
+    "url": "https://www.youtube.com/watch?v=4UTiixPWKLk",
+    "published": "2026-12-17T17:00:26Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/4UTiixPWKLk/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT35S",
+    "guide": null
+  },
+  {
+    "videoId": "Zf3n39HefMc",
+    "title": "Websites Not Loading? Do This Now! #windows11 #techhacks",
+    "url": "https://www.youtube.com/watch?v=Zf3n39HefMc",
+    "published": "2026-12-15T19:00:11Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/Zf3n39HefMc/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT30S",
+    "guide": null
+  },
+  {
+    "videoId": "No-mn7bVwwA",
+    "title": "How to Make a Multi boot USB using Ventoy",
+    "url": "https://www.youtube.com/watch?v=No-mn7bVwwA",
+    "published": "2026-12-14T20:00:17Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/No-mn7bVwwA/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "long",
+    "duration": "PT5M58S",
+    "guide": "/blog/ventoy/"
+  },
+  {
+    "videoId": "uIkbjLjeM5U",
+    "title": "Unlock Your Home Lab: Docker and Portainer on Proxmox",
+    "url": "https://www.youtube.com/watch?v=uIkbjLjeM5U",
+    "published": "2026-12-12T16:00:08Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/uIkbjLjeM5U/maxresdefault.jpg",
+    "category": "Proxmox & home lab",
+    "topics": [
+      "Proxmox & home lab"
+    ],
+    "format": "long",
+    "duration": "PT8M10S",
+    "guide": "/blog/docker-portainer-proxmox/"
+  },
+  {
+    "videoId": "j4oAMSthns8",
+    "title": "How to Install Windows 11 From USB With Rufus (Full Guide)",
+    "url": "https://www.youtube.com/watch?v=j4oAMSthns8",
+    "published": "2026-12-07T15:00:04Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/j4oAMSthns8/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "long",
+    "duration": "PT5M7S",
+    "guide": "/blog/windows-11-usb/"
+  },
+  {
+    "videoId": "pYoTBzM7DlE",
+    "title": "The Only PowerShell Command You Need For Crashes #SysAdmin",
+    "url": "https://www.youtube.com/watch?v=pYoTBzM7DlE",
+    "published": "2026-12-01T16:00:17Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/pYoTBzM7DlE/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT25S",
+    "guide": null
+  },
+  {
+    "videoId": "u9IlnIE98nM",
+    "title": "How to Fix Inaccessible Boot Device Error in Windows | Blue Screen",
+    "url": "https://www.youtube.com/watch?v=u9IlnIE98nM",
+    "published": "2026-11-30T20:34:20Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/u9IlnIE98nM/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "long",
+    "duration": "PT4M49S",
+    "guide": "/blog/inaccessible-boot-device/"
+  },
+  {
+    "videoId": "AUSLj9vISlQ",
+    "title": "How to Fix Windows 11 Update Errors? Update Failed Error",
+    "url": "https://www.youtube.com/watch?v=AUSLj9vISlQ",
+    "published": "2026-11-25T17:23:17Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/AUSLj9vISlQ/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "long",
+    "duration": "PT4M52S",
+    "guide": "/blog/windows-update-failing/"
+  },
+  {
+    "videoId": "mdbWSEOrCSU",
+    "title": "Extract text from any picture using the Snipping Tool",
+    "url": "https://www.youtube.com/watch?v=mdbWSEOrCSU",
+    "published": "2026-11-21T02:00:36Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/mdbWSEOrCSU/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT21S",
+    "guide": null
+  },
+  {
+    "videoId": "euvsm_UzhDo",
+    "title": "Why I Bought A Used QNAP For My Home Lab #HomeLab #QNAP #Tech",
+    "url": "https://www.youtube.com/watch?v=euvsm_UzhDo",
+    "published": "2026-11-19T19:40:30Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/euvsm_UzhDo/maxresdefault.jpg",
+    "category": "Proxmox & home lab",
+    "topics": [
+      "Proxmox & home lab"
+    ],
+    "format": "short",
+    "duration": "PT20S",
+    "guide": null
+  },
+  {
+    "videoId": "cQSZ718w-jg",
+    "title": "Forgot Windows 11 Password? Here's THE Solution",
+    "url": "https://www.youtube.com/watch?v=cQSZ718w-jg",
+    "published": "2026-11-17T11:00:27Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/cQSZ718w-jg/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "long",
+    "duration": "PT3M18S",
+    "guide": "/blog/windows-password-recovery/"
+  },
+  {
+    "videoId": "tPIjWFS2RVQ",
+    "title": "Emoji Shortcut Key | How to Open Emojis in Windows",
+    "url": "https://www.youtube.com/watch?v=tPIjWFS2RVQ",
+    "published": "2026-11-16T22:00:09Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/tPIjWFS2RVQ/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT8S",
+    "guide": null
+  },
+  {
+    "videoId": "9dD1Dhnsxq8",
+    "title": "Don't Use Proxmox Until You Do THIS!",
+    "url": "https://www.youtube.com/watch?v=9dD1Dhnsxq8",
+    "published": "2026-11-14T00:00:30Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/9dD1Dhnsxq8/maxresdefault.jpg",
+    "category": "Proxmox & home lab",
+    "topics": [
+      "Proxmox & home lab"
+    ],
+    "format": "long",
+    "duration": "PT8M47S",
+    "guide": "/blog/proxmox-first-steps/"
+  },
+  {
+    "videoId": "_epXqFBMw4k",
+    "title": "Why Windows 11 Makes You Sign In (And How to Skip It)",
+    "url": "https://www.youtube.com/watch?v=_epXqFBMw4k",
+    "published": "2026-11-10T15:24:22Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/_epXqFBMw4k/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "long",
+    "duration": "PT2M3S",
+    "guide": "/blog/windows-local-account/"
+  },
+  {
+    "videoId": "6RRVkTLoii4",
+    "title": "Pro users have been doing this for years, and it's simple 🔥 #Windows11 #TechTips",
+    "url": "https://www.youtube.com/watch?v=6RRVkTLoii4",
+    "published": "2026-11-03T14:00:24Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/6RRVkTLoii4/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT15S",
+    "guide": null
+  },
+  {
+    "videoId": "joT3UIjdoSE",
+    "title": "I Turned This Tiny PC Into a Home Server | Proxmox Install — Part 2",
+    "url": "https://www.youtube.com/watch?v=joT3UIjdoSE",
+    "published": "2026-10-31T00:00:29Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/joT3UIjdoSE/maxresdefault.jpg",
+    "category": "Proxmox & home lab",
+    "topics": [
+      "Proxmox & home lab"
+    ],
+    "format": "short",
+    "duration": "PT1M16S",
+    "guide": null
+  },
+  {
+    "videoId": "9WpJJ9gTjfU",
+    "title": "Turning a mini PC Into a Home Lab | Part 1 #60secops",
+    "url": "https://www.youtube.com/watch?v=9WpJJ9gTjfU",
+    "published": "2026-10-27T00:00:37Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/9WpJJ9gTjfU/maxresdefault.jpg",
+    "category": "Proxmox & home lab",
+    "topics": [
+      "Proxmox & home lab"
+    ],
+    "format": "short",
+    "duration": "PT38S",
+    "guide": null
+  },
+  {
+    "videoId": "oWLAUtKJbK8",
+    "title": "This Windows Shortcut Creates a Second Desktop Instantly!",
+    "url": "https://www.youtube.com/watch?v=oWLAUtKJbK8",
+    "published": "2026-10-26T17:00:25Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/oWLAUtKJbK8/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT12S",
+    "guide": null
+  },
+  {
+    "videoId": "ltC9vIe3H3I",
+    "title": "Stop Reinstalling Windows: 3 Commands That Fix Everything",
+    "url": "https://www.youtube.com/watch?v=ltC9vIe3H3I",
+    "published": "2026-10-25T20:59:19Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/ltC9vIe3H3I/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "long",
+    "duration": "PT7M45S",
+    "guide": "/blog/windows-repair-commands/"
+  },
+  {
+    "videoId": "jD3JkmqG63w",
+    "title": "The Free Way to Back Up Windows 11 to a NAS Every Day",
+    "url": "https://www.youtube.com/watch?v=jD3JkmqG63w",
+    "published": "2026-10-23T14:00:01Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/jD3JkmqG63w/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "long",
+    "duration": "PT5M14S",
+    "guide": "/blog/backup-windows-to-nas/"
+  },
+  {
+    "videoId": "1lMWncTPlvc",
+    "title": "Master Windows Screenshots in Seconds 💻 #tutorial #windows #productivity",
+    "url": "https://www.youtube.com/watch?v=1lMWncTPlvc",
+    "published": "2026-10-21T22:34:02Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/1lMWncTPlvc/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT12S",
+    "guide": null
+  },
+  {
+    "videoId": "Ngy0n8dlAhQ",
+    "title": "How to Zoom In and Out on Windows 11 🔍",
+    "url": "https://www.youtube.com/watch?v=Ngy0n8dlAhQ",
+    "published": "2026-10-20T13:30:32Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/Ngy0n8dlAhQ/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT9S",
+    "guide": null
+  },
+  {
+    "videoId": "FBkNHczLDk4",
+    "title": "🦖 How many of you knew this trick already? 😂👇",
+    "url": "https://www.youtube.com/watch?v=FBkNHczLDk4",
+    "published": "2026-10-17T20:58:53Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/FBkNHczLDk4/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT11S",
+    "guide": null
+  },
+  {
+    "videoId": "LDber-CtL8g",
+    "title": "Why Your Internet Is Slow (And How to Check It)",
+    "url": "https://www.youtube.com/watch?v=LDber-CtL8g",
+    "published": "2026-10-17T19:40:22Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/LDber-CtL8g/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "long",
+    "duration": "PT8M18S",
+    "guide": "/blog/windows-network-commands/"
+  },
+  {
+    "videoId": "NdVH-mBwHWo",
+    "title": "How to Enable Windows Sandbox — Your Disposable Desktop! #WindowsTips #shorts#60SecOps #pctips",
+    "url": "https://www.youtube.com/watch?v=NdVH-mBwHWo",
+    "published": "2026-10-16T01:00:29Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/NdVH-mBwHWo/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "short",
+    "duration": "PT21S",
+    "guide": null
+  },
+  {
+    "videoId": "zzYSdx9iGNA",
+    "title": "Run Linux on Windows 11 Without Replacing Windows (WSL2)",
+    "url": "https://www.youtube.com/watch?v=zzYSdx9iGNA",
+    "published": "2026-10-15T16:59:49Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/zzYSdx9iGNA/maxresdefault.jpg",
+    "category": "Windows",
+    "topics": [
+      "Windows"
+    ],
+    "format": "long",
+    "duration": "PT2M49S",
+    "guide": "/blog/wsl2-ubuntu/"
+  },
+  {
     "videoId": "sz6rf8Sy3fM",
     "title": "How to Unlock Windows God Mode 👀",
     "url": "https://www.youtube.com/watch?v=sz6rf8Sy3fM",
@@ -10,9 +505,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT12S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "_0MWrQmXzmo",
@@ -25,13 +520,13 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT12S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "b4l_Hu2OBkI",
-    "title": "Windows PC Running Slow Clear RAM Cache in Seconds",
+    "title": "6 GB of Hidden RAM Gone in One Click on Windows 11",
     "url": "https://www.youtube.com/watch?v=b4l_Hu2OBkI",
     "published": "2026-10-12T16:03:09Z",
     "description": "Windows PC running slow or showing a lot of cached memory? In this video, I show you how to use Microsoft RAMMap to inspect and clear standby memory in Windows 10 and Windows 11.\nYou’ll see the cached memory drop from about 6 GB to around 129 MB, and I’ll also explain why the cache starts increasing again afterward — which is completely normal.\nRAMMap is an official Microsoft Sysinternals tool and is useful as a troubleshooting step when you’re investigating memory pressure or unusual RAM usage.\nSubscribe to 60SecOps for more practical Windows troubleshooting, homelab, and IT tips.\n#Windows11 #Windows10 #RAMMap #WindowsTips #PCTroubleshooting #MicrosoftSysinternals #60SecOps",
@@ -40,9 +535,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "tutorial",
+    "format": "long",
     "duration": "PT1M27S",
-    "embeddable": true
+    "guide": "/blog/rammap-standby-memory/"
   },
   {
     "videoId": "dAj-JjjkF3A",
@@ -55,9 +550,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT9S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "DQ0BCPk8QFk",
@@ -66,13 +561,13 @@
     "published": "2026-10-09T18:44:27Z",
     "description": "This old Dell OptiPlex runs my homelab 24/7 — Home Assistant for my smart home, Immich for my private photo library, and Frigate for local security cameras.\nAll self-hosted. All running locally. ⚡\nSubscribe for more homelab, self-hosting, and IT tips.\n#Homelab #SelfHosted #HomeAssistant #Immich #Frigate #DellOptiPlex #Tech #60SecOps",
     "thumbnail": "https://i.ytimg.com/vi/DQ0BCPk8QFk/maxresdefault.jpg",
-    "category": "Homelab",
+    "category": "Proxmox & home lab",
     "topics": [
-      "Homelab"
+      "Proxmox & home lab"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT14S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "FBOESenTZ_o",
@@ -85,9 +580,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT10S",
-    "embeddable": true
+    "guide": "/blog/windows-repair-commands/"
   },
   {
     "videoId": "UpTYpfG9L28",
@@ -100,9 +595,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT9S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "l-2klZexNeo",
@@ -111,13 +606,13 @@
     "published": "2026-10-06T00:00:34Z",
     "description": "I use Uptime Kuma to monitor my Proxmox homelab and receive Telegram alerts whenever one of my services goes offline.\nIn this video, I show my real Proxmox homelab monitoring setup, how I organize services in Uptime Kuma, how monitors are added, and how I use Telegram notifications for outage alerts.\nI also demonstrate a real failure by stopping my Jellyfin container in Proxmox. You’ll see Uptime Kuma detect the outage, trigger a Telegram bot alert, and then detect the service again when Jellyfin comes back online.\n#Proxmox #UptimeKuma #Homelab #SelfHosting #Telegram #Jellyfin #Linux #60SecOps",
     "thumbnail": "https://i.ytimg.com/vi/l-2klZexNeo/maxresdefault.jpg",
-    "category": "Homelab",
+    "category": "Proxmox & home lab",
     "topics": [
-      "Homelab"
+      "Proxmox & home lab"
     ],
-    "format": "tutorial",
+    "format": "long",
     "duration": "PT3M39S",
-    "embeddable": true
+    "guide": "/blog/uptime-kuma-telegram/"
   },
   {
     "videoId": "QHyPnWiT-yo",
@@ -130,9 +625,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT8S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "-cA-QQD2wj0",
@@ -145,9 +640,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT12S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "roxTGWRp1UQ",
@@ -160,9 +655,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT8S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "n3rfYYLjnNk",
@@ -175,13 +670,13 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT17S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "oRDV8LvxdnY",
-    "title": "Shut Down Windows in Seconds With This Shortcut ⚡#windowsshortcut  #windowstips  #keyboardshortcuts",
+    "title": "Shut Down Windows in 2 Seconds With This Shortcut ⚡",
     "url": "https://www.youtube.com/watch?v=oRDV8LvxdnY",
     "published": "2026-10-01T01:07:26Z",
     "description": "Quick Shutdown Trick! Press Windows + X, then U, then U to power off your PC in seconds—no mouse needed.\nIt’s a simple shortcut that makes shutting down Windows faster and is handy when you want to work more efficiently.\nSave your work first, then give it a try.\nFollow for more Windows tips ⚡\n\n#WindowsTips #WindowsShortcut #KeyboardShortcuts #PCTips #TechTips #Windows11 #60SecOps",
@@ -190,9 +685,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT9S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "qdHY18S-hIM",
@@ -205,9 +700,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT14S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "D0-hpR_AkG0",
@@ -220,9 +715,9 @@
     "topics": [
       "Linux"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT10S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "N--VaYpdIww",
@@ -235,9 +730,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT10S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "pnJNbbYZrLM",
@@ -250,9 +745,24 @@
     "topics": [
       "Linux"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT27S",
-    "embeddable": true
+    "guide": null
+  },
+  {
+    "videoId": "MM7P6dyGdls",
+    "title": "How to Install Windows Server 2025 on VMware ESXi #vmware #windows #sysadmin",
+    "url": "https://www.youtube.com/watch?v=MM7P6dyGdls",
+    "published": "2026-09-23T01:00:26Z",
+    "description": "",
+    "thumbnail": "https://i.ytimg.com/vi/MM7P6dyGdls/maxresdefault.jpg",
+    "category": "Windows Server & virtualization",
+    "topics": [
+      "Windows Server & virtualization"
+    ],
+    "format": "short",
+    "duration": "PT25S",
+    "guide": null
   },
   {
     "videoId": "zLiCEsKe1T4",
@@ -265,9 +775,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT13S",
-    "embeddable": true
+    "guide": "/blog/ventoy/"
   },
   {
     "videoId": "CovSJj94tIU",
@@ -276,13 +786,13 @@
     "published": "2026-09-20T22:45:00Z",
     "description": "Don’t throw away your old PC! 💻♻️\n\nI turned this forgotten basement laptop into a Proxmox home server. It now runs virtual machines and self-hosted services downstairs while I manage everything from my computer upstairs.\n\nSubscribe to 60SecOps for more quick homelab, Linux and cybersecurity tips!\n\n#Proxmox #Homelab #HomeServer #SelfHosted #Linux #TechTips #60SecOps #Shorts",
     "thumbnail": "https://i.ytimg.com/vi/CovSJj94tIU/maxresdefault.jpg",
-    "category": "Homelab",
+    "category": "Proxmox & home lab",
     "topics": [
-      "Homelab"
+      "Proxmox & home lab"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "fw3Tx9k2Zqk",
@@ -295,9 +805,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT17S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "jPRCwDNXw30",
@@ -306,28 +816,28 @@
     "published": "2026-09-18T19:29:27Z",
     "description": "Learn how to run Kali Linux on Windows with ease. This tutorial will guide you through the simplest method to install and use Kali Linux on your Windows machine, allowing you to leverage the power of Linux for penetration testing, ethical hacking, and more, all within the familiar Windows environment. Whether you're a cybersecurity enthusiast or a professional, this video will show you the quickest way to get started with Kali Linux on Windows. With step-by-step instructions, you'll be up and running in no time, exploring the vast capabilities of Kali Linux without needing to dual-boot or set up a virtual machine. Discover the easiest way to use Kali Linux on Windows and enhance your cybersecurity skills today.",
     "thumbnail": "https://i.ytimg.com/vi/jPRCwDNXw30/maxresdefault.jpg",
-    "category": "Linux",
+    "category": "Windows",
     "topics": [
-      "Linux"
+      "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "OSQmom_i4bs",
-    "title": "How to Remove the Proxmox Subscription Nag Using PVE Helper Scripts #proxmox #tutorial #shorts",
+    "title": "How to Remove the Proxmox Subscription Nag Using PVE Helper Scripts",
     "url": "https://www.youtube.com/watch?v=OSQmom_i4bs",
     "published": "2026-09-07T05:43:33Z",
     "description": "Learn how to disable Proxmox alerts in this easy to follow tutorial, perfect for those setting up their home lab and looking for a seamless Proxmox experience. Proxmox is a powerful tool for managing virtual environments, but constant alerts can be distracting and disrupt your workflow. In this video, we will guide you through the simplest way to disable Proxmox alerts, allowing you to focus on what matters most in your home lab setup. With this proxmox tutorial, you will be able to customize your notification settings and enjoy a more efficient home lab management experience. By disabling unnecessary alerts, you can streamline your proxmox workflow and make the most out of your home lab.\nSubscribe to 60SecOps for more practical Proxmox, Windows and home lab tutorials.",
     "thumbnail": "https://i.ytimg.com/vi/OSQmom_i4bs/maxresdefault.jpg",
-    "category": "Homelab",
+    "category": "Proxmox & home lab",
     "topics": [
-      "Homelab"
+      "Proxmox & home lab"
     ],
-    "format": "unclassified",
+    "format": "long",
     "duration": "PT2M2S",
-    "embeddable": true
+    "guide": "/blog/proxmox-post-install-helper/"
   },
   {
     "videoId": "vslXtE4N9h0",
@@ -340,9 +850,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "amAxq3b4WKs",
@@ -355,9 +865,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "6BkqHQ0kaGE",
@@ -370,9 +880,9 @@
     "topics": [
       "Linux"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "lTpvhoSSAkE",
@@ -385,9 +895,9 @@
     "topics": [
       "Linux"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "ZvP0lQzzJyo",
@@ -400,9 +910,9 @@
     "topics": [
       "Linux"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "Gh4wAwrOTls",
@@ -415,9 +925,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "JU5vX4_PxMs",
@@ -430,9 +940,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "Z2x2LqD80uA",
@@ -445,9 +955,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "l9Dnyk-LG-Y",
@@ -460,9 +970,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "AtNQRq-OqU4",
@@ -475,9 +985,9 @@
     "topics": [
       "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT15S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "JhskLkn7L-o",
@@ -490,9 +1000,9 @@
     "topics": [
       "Linux"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   },
   {
     "videoId": "pzAyN629m4c",
@@ -501,12 +1011,12 @@
     "published": "2026-08-24T00:58:09Z",
     "description": "#wsl #linux #windows #ubuntu \n#sysadmin #techtips",
     "thumbnail": "https://i.ytimg.com/vi/pzAyN629m4c/maxresdefault.jpg",
-    "category": "Linux",
+    "category": "Windows",
     "topics": [
-      "Linux"
+      "Windows"
     ],
-    "format": "unclassified",
+    "format": "short",
     "duration": "PT11S",
-    "embeddable": true
+    "guide": null
   }
 ]

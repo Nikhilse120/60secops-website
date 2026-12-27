@@ -5,16 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to use Ventoy for Windows and Linux | 60SecOps</title>
 <meta name="description" content="Create one Ventoy USB for Windows 11, Ubuntu, Kali Linux, Parrot OS, and Proxmox. Boot an ISO from an internal drive and customize the menu with VentoyPlugson.">
-<link rel="canonical" href="https://www.60secops.com/blog/ventoy/">
+
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/guides.css">
 <link rel="stylesheet" href="/assets/tutorials.css">
 <style>.ventoy-guide{max-width:880px;line-height:1.65}.ventoy-guide section{margin-block:2rem}.ventoy-guide li+li{margin-top:.55rem}.ventoy-guide pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:.8rem;border:1px solid currentColor}.ventoy-guide code{overflow-wrap:anywhere}@media print{body,.ventoy-guide{background:#fff!important;color:#000!important}.ventoy-guide *{color:#000!important}header,footer{display:none}.ventoy-guide{max-width:none}}</style>
+<link rel="canonical" href="https://60secops.com/blog/ventoy/">
+<meta property="og:title" content="How to use Ventoy for Windows and Linux | 60SecOps">
+<meta property="og:description" content="Create one Ventoy USB for Windows 11, Ubuntu, Kali Linux, Parrot OS, and Proxmox. Boot an ISO from an internal drive and customize the menu with VentoyPlugson.">
+<meta property="og:url" content="https://60secops.com/blog/ventoy/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://i.ytimg.com/vi/No-mn7bVwwA/hqdefault.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "How to use Ventoy for Windows and Linux | 60SecOps", "description": "Create one Ventoy USB for Windows 11, Ubuntu, Kali Linux, Parrot OS, and Proxmox. Boot an ISO from an internal drive and customize the menu with VentoyPlugson.", "url": "https://60secops.com/blog/ventoy/", "headline": "How to use Ventoy for Windows and Linux", "image": "https://i.ytimg.com/vi/No-mn7bVwwA/hqdefault.jpg", "author": {"@type": "Organization", "name": "60SecOps"}, "publisher": {"@type": "Organization", "name": "60SecOps"}}</script>
 </head>
 <body>
-<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="/"><span class="brand-image"><img src="/assets/60secops-logo.png" alt=""></span><span>60Sec<em>Ops</em></span></a><div class="subnav"><a href="/blog/">Blog</a><a href="/downloads/">Downloads</a></div></nav></header>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="/"><span class="brand-image"><img src="/assets/60secops-logo.png" alt=""></span><span>60Sec<em>Ops</em></span></a><div class="subnav"><a href="/videos/">Videos</a><a href="/blog/">Blog</a><a href="/downloads/">Downloads</a></div></nav></header>
 <main class="wrap tutorials ventoy-guide">
-<h1>How to boot Windows and Linux from one USB with Ventoy</h1>
+<h1>How to boot Windows and Linux from one USB with Ventoy</h1><a class="watch-card" href="https://www.youtube.com/watch?v=No-mn7bVwwA"><img loading="lazy" src="https://i.ytimg.com/vi/No-mn7bVwwA/maxresdefault.jpg" alt=""><span><strong>Watch the video</strong><br>How to Make a Multi boot USB using Ventoy ↗</span></a>
 <p class="lead">Use one USB stick for Windows Setup, a live Ubuntu desktop, and the other installers you keep around for your lab. This walkthrough follows the 60SecOps demo on a Dell.</p>
 <nav aria-label="On this page"><a href="#install">Install</a> · <a href="#boot">Boot</a> · <a href="#internal">Internal drive</a> · <a href="#theme">Customize</a> · <a href="#troubleshoot">Troubleshoot</a></nav>
 <section id="install"><h2>1. Download and install Ventoy on Windows</h2>
@@ -39,5 +47,5 @@
 <section id="troubleshoot"><h2>6. Troubleshoot and maintain the stick</h2>
 <ul><li><strong>Windows starts instead.</strong> Open the one-time boot menu again and identify the USB by its name. If it is missing, reseat it and try another port.</li><li><strong>Ventoy loads but one image fails.</strong> Try a second image to see whether the issue affects the whole stick. Check the failing ISO’s download checksum. If offered, try WIMBOOT for a Windows image or GRUB2 mode for a Linux image.</li><li><strong>Secure Boot blocks startup.</strong> Check the <a href="https://www.ventoy.net/en/doc_secure.html">official Ventoy Secure Boot instructions</a> before enrolling anything. Follow your device owner’s policy on managed computers.</li><li><strong>Update Ventoy itself.</strong> Open a newer Ventoy package, verify the USB, and choose <strong>Update</strong>. Update is designed to preserve the data partition. Keep a backup of important files.</li></ul>
 <p><a href="https://www.ventoy.net/en/doc_start.html">Official installation guide</a> · <a href="https://ventoy.net/en/doc_browser.html">F2 browser</a> · <a href="https://ventoy.net/en/doc_treeview.html">F3 TreeView</a></p></section>
-</main><footer class="wrap tutorial-footer"><a href="/blog/">Back to setup guides</a></footer>
+</main><footer class="wrap tutorial-footer"><a href="/blog/">Back to setup guides</a><span class="footer-links"><a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></span></footer>
 </body></html>

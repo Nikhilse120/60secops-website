@@ -1,0 +1,23 @@
+NextcloudPi on Proxmox: installation checklist
+60SecOps companion reference
+https://60secops.com/blog/nextcloud-proxmox/
+Video: https://www.youtube.com/watch?v=wxaZfYOjBc8
+
+0:49 — Prepare and install
+Use existing Proxmox local storage. Search NextcloudPi on Community Scripts, review requirements and third-party source code, then copy the current installation command. Run in the Proxmox node shell only after confirming trust and backups; review prompts and choose storage with capacity.
+
+2:43 — Activate and sign in
+Open the displayed local address. Verify the server and certificate. Save the separate Nextcloud and NextcloudPi admin credentials securely, activate and sign in using the normal Nextcloud address.
+
+3:49 — Increase root disk
+Check host storage and backup first. Stop the LXC completely. Resources → root disk → Volume Action → Resize. Enter the additional space, verify capacity and restart the container.
+
+5:10 — Create users and test files
+Add a non-admin user under Accounts/Users, set a strong password and quota. Test in a private window. Create My Documents, upload a sample file, verify it opens, and share with selected permissions.
+
+7:03 — Client sync and backup
+Test official desktop or mobile client on the local network. Keep separate, recoverable backups of data, database and configuration. This demo does not configure remote access or NAS storage. Verify migration before deleting cloud originals.
+
+References
+NextcloudPi Community Scripts page: https://community-scripts.org/scripts/nextcloudpi
+Nextcloud backup instructions: https://docs.nextcloud.com/server/stable/admin_manual/maintenance/backup.html

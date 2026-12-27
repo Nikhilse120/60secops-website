@@ -1,0 +1,16 @@
+Windows 11 USB installation checklist
+60SecOps companion reference
+https://60secops.com/blog/windows-11-usb/
+Video: https://www.youtube.com/watch?v=j4oAMSthns8
+
+Before you start
+Back up the PC and USB. Download the official Windows 11 ISO and Rufus. Check hardware requirements, Windows edition and activation.
+
+Prepare the USB
+Select the USB by size and device name. Select the ISO, standard Windows installation and GPT for the UEFI system demonstrated. Verify the erase warning is for the USB. Wait for READY.
+
+Install
+Boot the target with its one-time boot menu. Select the correct edition, disk and destination. A clean installation can erase files; do not delete partitions without verified backups and correct disk identity.
+
+Verify
+Complete setup; check drivers, Windows Update and activation. Restore backed-up files after verifying the system is stable.

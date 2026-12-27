@@ -1,0 +1,16 @@
+INACCESSIBLE_BOOT_DEVICE troubleshooting checklist
+60SecOps companion reference
+https://60secops.com/blog/inaccessible-boot-device/
+Video: https://www.youtube.com/watch?v=u9IlnIE98nM
+
+Start with the symptom
+Record the exact stop code and recent changes. Secure your BitLocker recovery key and backup data before making changes.
+
+Check storage visibility
+Use WinRE and DiskPart list disk/list volume to check whether the expected drive is detected; never clean or format an unfamiliar disk.
+
+Investigate the cause
+If the error followed a storage-controller or firmware change, verify the previous known-good configuration and hardware/vendor guidance. Do not change RAID/AHCI modes at random. If a driver/update changed, consider supported rollback options.
+
+Verify and escalate
+If the drive is unreadable or shows hardware trouble, prioritize recovery. Review the specific case in the video and link to the broader Windows boot repair guide.

@@ -1,0 +1,294 @@
+{
+  "wxaZfYOjBc8": {
+    "guide": "/blog/nextcloud-proxmox/",
+    "category": "Self-hosting",
+    "format": "long"
+  },
+  "LbSRxwOb-oE": {
+    "guide": "/blog/windows-11-c-drive-full/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "No-mn7bVwwA": {
+    "guide": "/blog/ventoy/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "uIkbjLjeM5U": {
+    "guide": "/blog/docker-portainer-proxmox/",
+    "category": "Proxmox & home lab",
+    "format": "long"
+  },
+  "j4oAMSthns8": {
+    "guide": "/blog/windows-11-usb/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "u9IlnIE98nM": {
+    "guide": "/blog/inaccessible-boot-device/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "AUSLj9vISlQ": {
+    "guide": "/blog/windows-update-failing/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "cQSZ718w-jg": {
+    "guide": "/blog/windows-password-recovery/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "9dD1Dhnsxq8": {
+    "guide": "/blog/proxmox-first-steps/",
+    "category": "Proxmox & home lab",
+    "format": "long"
+  },
+  "_epXqFBMw4k": {
+    "guide": "/blog/windows-local-account/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "ltC9vIe3H3I": {
+    "guide": "/blog/windows-repair-commands/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "jD3JkmqG63w": {
+    "guide": "/blog/backup-windows-to-nas/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "LDber-CtL8g": {
+    "guide": "/blog/windows-network-commands/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "zzYSdx9iGNA": {
+    "guide": "/blog/wsl2-ubuntu/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "b4l_Hu2OBkI": {
+    "guide": "/blog/rammap-standby-memory/",
+    "category": "Windows",
+    "format": "long"
+  },
+  "l-2klZexNeo": {
+    "guide": "/blog/uptime-kuma-telegram/",
+    "category": "Proxmox & home lab",
+    "format": "long"
+  },
+  "OSQmom_i4bs": {
+    "guide": "/blog/proxmox-post-install-helper/",
+    "category": "Proxmox & home lab",
+    "format": "long"
+  },
+  "gtiBvvHOkos": {
+    "guide": "/blog/windows-11-c-drive-full/",
+    "category": "Windows",
+    "format": "short"
+  },
+  "zLiCEsKe1T4": {
+    "guide": "/blog/ventoy/",
+    "category": "Windows",
+    "format": "short"
+  },
+  "FBOESenTZ_o": {
+    "guide": "/blog/windows-repair-commands/",
+    "category": "Windows",
+    "format": "short"
+  },
+  "ybzSyoBAO4Y": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "7nmxFVUE3TU": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "vWOY5OdeTeQ": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "5RcaBWM-N_0": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "4UTiixPWKLk": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "Zf3n39HefMc": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "pYoTBzM7DlE": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "mdbWSEOrCSU": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "euvsm_UzhDo": {
+    "category": "Proxmox & home lab",
+    "format": "short"
+  },
+  "tPIjWFS2RVQ": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "6RRVkTLoii4": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "joT3UIjdoSE": {
+    "category": "Proxmox & home lab",
+    "format": "short"
+  },
+  "9WpJJ9gTjfU": {
+    "category": "Proxmox & home lab",
+    "format": "short"
+  },
+  "oWLAUtKJbK8": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "1lMWncTPlvc": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "Ngy0n8dlAhQ": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "FBkNHczLDk4": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "NdVH-mBwHWo": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "sz6rf8Sy3fM": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "_0MWrQmXzmo": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "dAj-JjjkF3A": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "DQ0BCPk8QFk": {
+    "category": "Proxmox & home lab",
+    "format": "short"
+  },
+  "UpTYpfG9L28": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "QHyPnWiT-yo": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "-cA-QQD2wj0": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "roxTGWRp1UQ": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "n3rfYYLjnNk": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "oRDV8LvxdnY": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "qdHY18S-hIM": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "D0-hpR_AkG0": {
+    "category": "Linux",
+    "format": "short"
+  },
+  "N--VaYpdIww": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "pnJNbbYZrLM": {
+    "category": "Linux",
+    "format": "short"
+  },
+  "MM7P6dyGdls": {
+    "category": "Windows Server & virtualization",
+    "format": "short"
+  },
+  "CovSJj94tIU": {
+    "category": "Proxmox & home lab",
+    "format": "short"
+  },
+  "fw3Tx9k2Zqk": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "jPRCwDNXw30": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "vslXtE4N9h0": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "amAxq3b4WKs": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "6BkqHQ0kaGE": {
+    "category": "Linux",
+    "format": "short"
+  },
+  "lTpvhoSSAkE": {
+    "category": "Linux",
+    "format": "short"
+  },
+  "ZvP0lQzzJyo": {
+    "category": "Linux",
+    "format": "short"
+  },
+  "Gh4wAwrOTls": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "JU5vX4_PxMs": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "Z2x2LqD80uA": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "l9Dnyk-LG-Y": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "AtNQRq-OqU4": {
+    "category": "Windows",
+    "format": "short"
+  },
+  "JhskLkn7L-o": {
+    "category": "Linux",
+    "format": "short"
+  },
+  "pzAyN629m4c": {
+    "category": "Windows",
+    "format": "short"
+  }
+}

@@ -1,9 +1,15 @@
-const downloadName = /^\/downloads\/(intel-amt-setup|proxmox-docker-portainer-commands|wsl2-ubuntu-commands)\.(pdf|docx|txt)$/;
+const downloadName = /^\/downloads\/(intel-amt-setup|proxmox-docker-portainer-commands|wsl2-ubuntu-commands|windows11-boot-repair|nextcloud-proxmox|windows11-c-drive-cleanup|windows-update-troubleshooting|windows-repair-commands|windows11-usb-installation|inaccessible-boot-device)\.(pdf|docx|txt)$/;
 
 const pageNames = new Map([
   ["/", "Homepage"],
   ["/blog/", "Blog"],
   ["/downloads/", "Downloads"],
+  ["/videos/", "Video catalog"],
+  ["/blog/windows-11-boot-repair/", "Windows 11 won’t boot? Diagnose and repair startup without resetting"],
+  ["/blog/nextcloud-proxmox/", "Install Nextcloud on Proxmox with NextcloudPi (LXC)"],
+  ["/blog/windows-11-c-drive-full/", "C Drive Full? Find hidden files and safely free up space in Windows 11"],
+  ["/blog/docker-portainer-proxmox/", "Install Docker and Portainer on Proxmox using an Ubuntu VM"],
+
   ["/guides/intel-amt/", "Intel AMT guide"],
 ]);
 

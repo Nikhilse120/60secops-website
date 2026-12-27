@@ -1,0 +1,18 @@
+Windows 11 update troubleshooting
+60SecOps companion reference
+https://60secops.com/blog/windows-update-failing/
+Video: https://www.youtube.com/watch?v=AUSLj9vISlQ
+
+Prepare
+Back up files; restart, check free space and date/time. Run the Windows Update troubleshooter and note the error or KB number.
+
+Repair system files
+Run these separately in an elevated Command Prompt. Wait for each to finish and read the result.
+DISM /Online /Cleanup-Image /RestoreHealth
+sfc /scannow
+
+Retry
+Restart and retry Windows Update. If the same KB fails, check Update history and the Microsoft Update Catalog for the matching Windows version and architecture.
+
+Escalate safely
+Review the linked guide for update-cache troubleshooting; avoid blindly deleting system folders. Where available, use Settings → System → Recovery → Fix problems using Windows Update after backing up.

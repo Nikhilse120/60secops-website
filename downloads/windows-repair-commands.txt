@@ -1,0 +1,26 @@
+Windows repair command reference
+60SecOps companion reference
+https://60secops.com/blog/windows-repair-commands/
+Video: https://www.youtube.com/watch?v=ltC9vIe3H3I
+
+Repair system files
+Open an elevated Command Prompt. Run separately, read results and retest.
+DISM /Online /Cleanup-Image /RestoreHealth
+sfc /scannow
+
+Scan file system
+For a running Windows OS:
+chkdsk C: /scan
+If hardware failure is suspected, prioritize backup.
+
+Review application updates
+winget upgrade
+Review individual packages before updating; do not assume every update is required.
+
+Diagnose networking
+ipconfig /all
+ipconfig /flushdns
+Preserve static IP/DNS settings before considering deeper resets.
+
+Other diagnostics
+Use powercfg /energy for power issues, or mdsched.exe for suspected memory issues. Save work before restarting. Use the linked guide to choose the matching tool.
